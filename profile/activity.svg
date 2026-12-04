@@ -46,29 +46,11 @@ viewBox="0 0 1200 245">
       height="13"
       rx="2"
       fill="#161b22">
-    <title>2025-12-03: 0 contributions</title>
-</rect>
-
-<rect x="28"
-      y="94"
-      width="13"
-      height="13"
-      rx="2"
-      fill="#161b22">
-    <title>2025-12-04: 0 contributions</title>
-</rect>
-
-<rect x="28"
-      y="110"
-      width="13"
-      height="13"
-      rx="2"
-      fill="#161b22">
     <title>2025-12-05: 0 contributions</title>
 </rect>
 
 <rect x="28"
-      y="126"
+      y="94"
       width="13"
       height="13"
       rx="2"
@@ -3323,6 +3305,24 @@ viewBox="0 0 1200 245">
       rx="2"
       fill="#161b22">
     <title>2026-12-02: 0 contributions</title>
+</rect>
+
+<rect x="860"
+      y="142"
+      width="13"
+      height="13"
+      rx="2"
+      fill="#161b22">
+    <title>2026-12-03: 0 contributions</title>
+</rect>
+
+<rect x="860"
+      y="158"
+      width="13"
+      height="13"
+      rx="2"
+      fill="#161b22">
+    <title>2026-12-04: 0 contributions</title>
 </rect>
 
 <rect x="28"
