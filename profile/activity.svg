@@ -36,7 +36,7 @@ viewBox="0 0 1200 245">
       font-family="Segoe UI,Arial,sans-serif"
       font-size="12"
       fill="#8b949e">
-    75 contributions in the last year
+    41 contributions in the last year
 </text>
 
 
@@ -46,20 +46,11 @@ viewBox="0 0 1200 245">
       height="13"
       rx="2"
       fill="#161b22">
-    <title>2026-01-01: 0 contributions</title>
-</rect>
-
-<rect x="28"
-      y="94"
-      width="13"
-      height="13"
-      rx="2"
-      fill="#161b22">
     <title>2026-01-02: 0 contributions</title>
 </rect>
 
 <rect x="28"
-      y="110"
+      y="94"
       width="13"
       height="13"
       rx="2"
@@ -2340,8 +2331,8 @@ viewBox="0 0 1200 245">
       width="13"
       height="13"
       rx="2"
-      fill="#161b22">
-    <title>2026-09-13: 0 contributions</title>
+      fill="#0e4429">
+    <title>2026-09-13: 1 contributions</title>
 </rect>
 
 <rect x="620"
@@ -2502,8 +2493,8 @@ viewBox="0 0 1200 245">
       width="13"
       height="13"
       rx="2"
-      fill="#39d353">
-    <title>2026-10-01: 20 contributions</title>
+      fill="#26a641">
+    <title>2026-10-01: 7 contributions</title>
 </rect>
 
 <rect x="652"
@@ -2520,8 +2511,8 @@ viewBox="0 0 1200 245">
       width="13"
       height="13"
       rx="2"
-      fill="#39d353">
-    <title>2026-10-03: 23 contributions</title>
+      fill="#161b22">
+    <title>2026-10-03: 0 contributions</title>
 </rect>
 
 <rect x="668"
@@ -2547,8 +2538,8 @@ viewBox="0 0 1200 245">
       width="13"
       height="13"
       rx="2"
-      fill="#0e4429">
-    <title>2026-10-06: 1 contributions</title>
+      fill="#161b22">
+    <title>2026-10-06: 0 contributions</title>
 </rect>
 
 <rect x="668"
@@ -3321,8 +3312,17 @@ viewBox="0 0 1200 245">
       width="13"
       height="13"
       rx="2"
+      fill="#0e4429">
+    <title>2026-12-31: 2 contributions</title>
+</rect>
+
+<rect x="860"
+      y="158"
+      width="13"
+      height="13"
+      rx="2"
       fill="#161b22">
-    <title>2026-12-31: 0 contributions</title>
+    <title>2027-01-01: 0 contributions</title>
 </rect>
 
 <rect x="28"
